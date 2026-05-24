@@ -1,4 +1,4 @@
-file(GLOB SOURCES src/*.cpp ../shared/*.cpp)
+file(GLOB_RECURSE SOURCES src/*.cpp ../shared/*.cpp)
 
 add_executable(psn ${SOURCES})
 
